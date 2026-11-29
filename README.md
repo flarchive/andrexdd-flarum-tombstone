@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of andrexdd/tombstone.** Not for installation: use [Packagist](https://packagist.org/packages/andrexdd/tombstone) or the [upstream repository](https://github.com/andrexdd/flarum-tombstone).
 
-**0** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/andrexdd-flarum-tombstone/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0.0`
+**2** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/andrexdd-flarum-tombstone/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-11-24 | `^2.0.0` | [Browse](https://github.com/flarchive/andrexdd-flarum-tombstone/tree/archive/v1.0.0) |
+| `v1.0.1` | 2026-11-29 | `^2.0.0` | [Browse](https://github.com/flarchive/andrexdd-flarum-tombstone/tree/archive/v1.0.1) |
 
 Catalog entry: [packages/andrexdd-flarum-tombstone.json](https://github.com/flarchive/archive-index/blob/main/packages/andrexdd-flarum-tombstone.json)
 
